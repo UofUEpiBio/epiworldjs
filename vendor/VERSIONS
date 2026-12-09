@@ -1,2 +1,2 @@
 # Vendored header-only dependencies, written by `make update-vendors`.
-epiworld https://github.com/UofUEpiBio/epiworld.git 7d731a639d915d5031943c375e7d701107786305
+epiworld https://github.com/UofUEpiBio/epiworld.git 2d34b4db53a161d9c419f687e76aeb48fadfa033
